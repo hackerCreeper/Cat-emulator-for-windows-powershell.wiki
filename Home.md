@@ -4,4 +4,4 @@ Cat Emulator For Windows Powershell is a Golang Emulator, and is based on https:
 
 # How to run
 
-it's simple. **`go run CEFWP.go`** . That’s all it takes, and it’s ready. the _file.txt_ any file you choose is the file where the program will save the result.
+it's simple. **`go run CEFWP.go file.txt`** . That’s all it takes, and it’s ready. the _file.txt_ any file you choose is the file where the program will save the result.
